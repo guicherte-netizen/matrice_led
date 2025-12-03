@@ -1,0 +1,32 @@
+body {
+  background: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: repeat(12, 40px); /* 12 LEDs par ligne */
+  gap: 10px;
+}
+
+.led-btn {
+  width: 40px;
+  height: 40px;
+  background-color: #333;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.on {
+  background-color: rgb(96, 176, 200) !important;
+  box-shadow: 0 0 10px rgb(96, 176, 200);
+}
